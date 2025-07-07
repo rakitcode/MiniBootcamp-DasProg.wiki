@@ -6,7 +6,7 @@ Ini adalah pusat dokumentasi dan materi untuk Mini Bootcamp. Silakan gunakan daf
 
 ### Daftar Materi
 
-* **[[Prerequisite: Persiapan Lingkungan Development (Windows)]]**
+* **[[Prerequisite]]**
 * **[[Modul 0: Pengenalan Bahasa C]]**
 * **[[Modul 1: Percabangan]]**
 * **[[Modul 2: Perulangan]]**
