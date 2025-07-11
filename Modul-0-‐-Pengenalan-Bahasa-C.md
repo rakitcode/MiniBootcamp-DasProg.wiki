@@ -523,7 +523,7 @@ Postfix Decrement: b = 4, d = 5
 
 ## Operator Relasional
 
-Operator Relasional digunakan untuk memeriksa relasi dan membandingkan nilai dari dua operan. Jika benar akan menghasilkan nilai TRUE (direpresentasikan angka 1), jika salah maka akan menghasilkan nilai FALSE (direpresentasikan angka 0).
+Operator Relasional digunakan untuk memeriksa relasi dan membandingkan nilai dari dua operan. Jika benar akan menghasilkan nilai `TRUE` (direpresentasikan angka 1), jika salah maka akan menghasilkan nilai `FALSE` (direpresentasikan angka 0).
 
 | Operator | Simbol | Keterangan | Contoh |
 |:--:|:--:|:--:|:--:|
@@ -536,7 +536,7 @@ Operator Relasional digunakan untuk memeriksa relasi dan membandingkan nilai dar
 
 ## Operator Logika
 
-Operator Logika digunakan untuk melakukan tes pada kondisi/ekspresi, apakah kondisi tersebut benar atau salah. Operator logika hanya akan menghasilkan nilai TRUE (jika benar) atau FALSE (jika salah). TRUE direpresentasikan oleh angka 1, sedangkan FALSE oleh angka 0.
+Operator Logika digunakan untuk melakukan tes pada kondisi/ekspresi, apakah kondisi tersebut benar atau salah. Operator logika hanya akan menghasilkan nilai `TRUE` (jika benar) atau `FALSE` (jika salah). `TRUE` direpresentasikan oleh angka 1, sedangkan `FALSE` oleh angka 0.
 
 Operator-operator logika dalam bahasa C adalah sebagai berikut.
 
@@ -583,7 +583,7 @@ Agar lebih memahaminya, perhatikan penggunaan Operator Bitwise pada contoh berik
 
 Contoh penggunaan operator bitwise:
 
-Misal 12 dan 5. Representasi 12 dan 5 dalam basis biner adalah 12 = (1100) dan 5 = (0101). Maka, operasi bitwise adalah sebagai berikut.
+Misal 12 dan 5. Representasi 12 dan 5 dalam basis biner adalah `12 = (1100) dan 5 = (0101)`. Maka, operasi bitwise adalah sebagai berikut.
 
 ### Bitwise AND
 
@@ -621,18 +621,18 @@ Misal 12 dan 5. Representasi 12 dan 5 dalam basis biner adalah 12 = (1100) dan 5
 
 ### Bitwise SHIFT LEFT
 
-Misal kita hendak menggeser bit bilangan 13 ke kiri sebanyak 2, maka 13 << 2.
+Misal kita hendak menggeser bit bilangan 13 ke kiri sebanyak 2, maka `13 << 2`.
 
 ```
      13 = (001101)
 13 << 2 = (110100)
 ```
 
-Bisa diperhatikan, bit paling kanan setelah digeser akan diisi oleh 0. Maka hasil dari 13 << 2 = 52.
+Bisa diperhatikan, bit paling kanan setelah digeser akan diisi oleh 0. Maka hasil dari `13 << 2 = 52`.
 
 ### Bitwise SHIFT RIGHT
 
-Misal kita hendak menggeser bit bilangan 13 ke kanan sebanyak 2, maka 13 >> 2.
+Misal kita hendak menggeser bit bilangan 13 ke kanan sebanyak 2, maka `13 >> 2`.
 
 ```
      13 = (001101)
@@ -640,7 +640,7 @@ Misal kita hendak menggeser bit bilangan 13 ke kanan sebanyak 2, maka 13 >> 2.
  Rett
 ```
 
-Bisa diperhatikan, bit paling kiri setelah digeser akan diisi oleh 0. Maka hasil dari 13 >> 2 = 3.
+Bisa diperhatikan, bit paling kiri setelah digeser akan diisi oleh 0. Maka hasil dari `13 >> 2 = 3`.
 
 <div align="center">
 
@@ -678,8 +678,6 @@ Selain operator-operator yang telah dijelaskan sebelumnya, terdapat beberapa ope
 | Ternary       | ? :    | untuk membuat kondisi     |
 | Increment     | ++     | untuk menambah 1          |
 | Decrement     | --     | untuk mengurangi 1        |
-
-
 
 > ## Source :
 
