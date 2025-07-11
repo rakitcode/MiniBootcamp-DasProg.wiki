@@ -4,7 +4,11 @@
 
 </div>
 
+<div align="center">
+
 # Pengenalan Bahasa C
+
+</div>
 
 ## Program "Hello, world."
 
@@ -118,7 +122,11 @@ int main(){
 }
 ```
 
+<div align="center">
+
 # Keyword dan Identifier
+
+</div>
 
 ## Keyword
 
@@ -155,7 +163,11 @@ Variabel adalah sebuah tempat menyimpan sebuah nilai. Sementara tipe data adalah
 <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/variabel.png?raw=true" alt="Analogi Variabel" width="500">
 </div>
 
+<div align="center">
+
 # Variabel
+
+</div>
 
 ## Aturan Penulisan Variabel pada C
 
@@ -228,7 +240,11 @@ int main(){
 }
 ```
 
+<div align="center">
+
 # TIPE DATA
+
+</div>
 
 ## Tipe Data Dasar pada C
 
@@ -308,7 +324,11 @@ int main(){
 }
 ```
 
+<div align="center">
+
 # Input dan Output Dasar
+
+</div>
 
 ## Output Dasar
 
@@ -385,7 +405,11 @@ Output :
 n mempunyai nilai = 3
 ```
 
+<div align="center">
+
 # Operator
+
+</div>
 
 Operator adalah sebuah simbol yang digunakan untuk melakukan operasi tertentu.
 
@@ -538,7 +562,11 @@ d = ((a >= b) || (a < c));               // 0 (FALSE)
 d = ((b != b) || (b > c)) && (c == a);   // 1 (TRUE)
 ```
 
+<div align="center">
+
 ## Operator Bitwise
+
+</div>
 
 Operator Bitwise, seperti namanya digunakan untuk melakukan operasi pada dua operan dalam skala biner (bilangan basis 2). Sebelum mempelajari lebih lanjut cara kerja operasi bitwise, perhatikan tabel berikut.
 
@@ -614,7 +642,11 @@ Misal kita hendak menggeser bit bilangan 13 ke kanan sebanyak 2, maka 13 >> 2.
 
 Bisa diperhatikan, bit paling kiri setelah digeser akan diisi oleh 0. Maka hasil dari 13 >> 2 = 3.
 
+<div align="center">
+
 ## Operator Gabungan
+
+</div>
 
 Operator Gabungan adalah operator yang terdiri dari gabungan dua operator. Tujuan dari operator gabungan adalah untuk mempersingkat penulisan kode. Berikut adalah operator gabungan dalam bahasa C.
 
@@ -631,7 +663,11 @@ Operator Gabungan adalah operator yang terdiri dari gabungan dua operator. Tujua
 | >>=      | a >>= b| a = a >> b       |
 | <<=      | a <<= b| a = a << b       |
 
+<div align="center">
+
 ## Operator Lain
+
+</div>
 
 Selain operator-operator yang telah dijelaskan sebelumnya, terdapat beberapa operator lain yang terdapat pada bahasa C. Berikut penjelasannya.
 
