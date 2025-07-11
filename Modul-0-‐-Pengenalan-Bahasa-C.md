@@ -151,7 +151,9 @@ Aturan penamaan identifier:
 
 Variabel adalah sebuah tempat menyimpan sebuah nilai. Sementara tipe data adalah jenis nilai yang akan tersimpan dalam variabel.
 
-![Analogi Variabel](https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/variabel.png)
+<div align="center">
+<img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/variabel.png?raw=true" alt="Analogi Variabel" width="500">
+</div>
 
 # Variabel
 
@@ -232,7 +234,9 @@ int main(){
 
 Sesuai namanya, tipe data dasar adalah tipe data yang paling dasar dalam bahasa pemrograman C.
 
-![Pembagian Tipe Data](https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/tipe-data.png)
+<div align="center">
+<img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/tipe-data.png?raw=true" alt="Pembagian Tipe Data" width="500" >
+</div>
 
 1. Char : adalah tipe data yang berisi 1 huruf atau 1 karakter;
 2. Integer : adalah tipe data yang berupa angka;
@@ -316,7 +320,9 @@ Oleh sebab itu, ketika kita diharuskan untuk menuliskan `#include <stdio.h>` di 
 
 Berikut ini struktur dasar fungsi `printf()` :
 
-![Pembagian Tipe Data](https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/output.png)
+<div align="center">
+<img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/output.png?raw=true" alt="Struktur Dasar printf()" width="500">
+</div>
 
 `"format"` adalah sebuah teks (string) untuk ditampilkan. Lalu tanda `...` akan berisi sebuah variabel atau nilai untuk ditampilkan berdasarkan format yang diberikan pada teks `"format"`.
 
@@ -346,13 +352,17 @@ Fungsi `scanf()`
 
 adalah fungsi untuk mengambil input dari keyboard. Fungsi ini memiliki format seperti fungsi `printf()`.
 
-![Pembagian Tipe Data](https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/input.png)
+<div align="center">
+<img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/input.png?raw=true" alt="Struktur Dasar scanf()" width="500">
+</div>
 
 Contoh :
 
 Program di bawah menerima input berupa bilangan bulat yang disimpan pada variabel `n`, kemudian mencetak nilai variabel `n` dengan format
 
 `“n mempunyai nilai = n”`.
+
+
 
 ```c
 #include <stdio.h>
