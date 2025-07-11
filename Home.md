@@ -7,7 +7,7 @@ Ini adalah pusat dokumentasi dan materi untuk Mini Bootcamp. Silakan gunakan daf
 ### Daftar Materi
 
 * **[[Prerequisite]]**
-* **[[Modul 0: Pengenalan Bahasa C]]**
-* **[[Modul 1: Percabangan]]**
-* **[[Modul 2: Perulangan]]**
-* **[[Modul 3: Array & String]]**
+* **[[Modul 0 - Pengenalan Bahasa C]]**
+* **[[Modul 1 - Percabangan]]**
+* **[[Modul 2 - Perulangan]]**
+* **[[Modul 3 - Array & String]]**
