@@ -26,8 +26,6 @@ int main()
 
 Salinlah kode di atas pada IDE, kemudian compile dan jalankan. Proses compilation akan menghasilkan output sebagai berikut.
 
-![Output of Hello World program](./media/image1.png)
-
 ## Struktur Dasar Program C
 
 Setiap kita ingin membuat program C, kita harus menuliskan struktur seperti berikut ini :
@@ -153,6 +151,8 @@ Aturan penamaan identifier:
 
 Variabel adalah sebuah tempat menyimpan sebuah nilai. Sementara tipe data adalah jenis nilai yang akan tersimpan dalam variabel.
 
+![Analogi Variabel](https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/variabel.png)
+
 # Variabel
 
 ## Aturan Penulisan Variabel pada C
@@ -231,6 +231,8 @@ int main(){
 ## Tipe Data Dasar pada C
 
 Sesuai namanya, tipe data dasar adalah tipe data yang paling dasar dalam bahasa pemrograman C.
+
+![Pembagian Tipe Data](https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/tipe-data.png)
 
 1. Char : adalah tipe data yang berisi 1 huruf atau 1 karakter;
 2. Integer : adalah tipe data yang berupa angka;
@@ -314,6 +316,8 @@ Oleh sebab itu, ketika kita diharuskan untuk menuliskan `#include <stdio.h>` di 
 
 Berikut ini struktur dasar fungsi `printf()` :
 
+![Pembagian Tipe Data](https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/output.png)
+
 `"format"` adalah sebuah teks (string) untuk ditampilkan. Lalu tanda `...` akan berisi sebuah variabel atau nilai untuk ditampilkan berdasarkan format yang diberikan pada teks `"format"`.
 
 Mari kita lihat contohnya :
@@ -341,6 +345,8 @@ int main(){
 Fungsi `scanf()`
 
 adalah fungsi untuk mengambil input dari keyboard. Fungsi ini memiliki format seperti fungsi `printf()`.
+
+![Pembagian Tipe Data](https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/input.png)
 
 Contoh :
 
