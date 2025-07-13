@@ -14,9 +14,9 @@
 
 Mari kita mulai dengan membuat program sederhana, yakni program untuk menampilkan kalimat “Hello, world!” pada layar (konsol).
 
-Buatlah program baru dengan format penamaan `(nama_file).c`, ex : `hello.c`
+Buatlah program baru dengan format penamaan `(nama_file).c`, ex: `hello.c`
 
-kemudian isi dengan kode berikut :
+kemudian isi dengan kode berikut:
 
 ```c
 #include <stdio.h>
@@ -28,7 +28,10 @@ int main()
 }
 ```
 
-Salinlah kode di atas pada IDE, kemudian compile dan jalankan. Proses compilation akan menghasilkan output sebagai berikut.
+Salinlah kode di atas pada IDE, kemudian compile dan jalankan. Proses compilation akan menghasilkan output sebagai berikut:
+```
+Hello, world!
+```
 
 ## Struktur Dasar Program C
 
@@ -50,7 +53,7 @@ Kalau kita perhatikan, struktur program tersebut dibagi menjadi dua bagian utama
 1. Bagian Include
 2. Blok Fungsi Main
 
-Mari kita bahas lebih detail :
+Mari kita bahas lebih detail:
 
 ### Header File
 
@@ -88,7 +91,7 @@ Contoh:
 printf("Hello World!");
 ```
 
-Artinya : kita menyuruh komputer untuk mencetak teks `Hello World!` ke console.
+Artinya, kita menyuruh komputer untuk mencetak teks `Hello World!` ke console.
 
 Perhatikan juga, setiap statement di dalam program C wajib diakhiri dengan titik koma (`;`), kalau tidak maka program akan error.
 
@@ -96,7 +99,7 @@ Perhatikan juga, setiap statement di dalam program C wajib diakhiri dengan titik
 
 Komentar adalah bagian yang tidak akan dieksekusi oleh komputer. Komentar bisanya digunakan untuk membuat keterangan pada kode program.
 
-Contoh Komentar :
+Contoh Komentar:
 
 ```c
 // ini adalah komentar
@@ -104,7 +107,7 @@ Contoh Komentar :
 
 Kita bisa menggunakan garis miring ganda (`//`) untuk membuat komentar satu baris dan tanda (`/**/`) untuk membuat komentar beberapa baris.
 
-Contoh :
+Contoh:
 
 ```c
 #include <stdio.h>
@@ -121,6 +124,8 @@ int main(){
     return 0;
 }
 ```
+
+---
 
 <div align="center">
 
@@ -165,13 +170,15 @@ Variabel adalah sebuah tempat menyimpan sebuah nilai. Sementara tipe data adalah
 
 <div align="center">
 
+---
+
 # Variabel
 
 </div>
 
 ## Aturan Penulisan Variabel pada C
 
-Ada beberapa aturan penulisan variabel yang harus kamu ketahui :
+Ada beberapa aturan penulisan variabel yang harus kamu ketahui:
 
 1. Nama variabel tidak boleh didahului dengan simbol dan angka.
 2. Nama variabel tidak boleh menggunakan kata kunci yang sudah ada pada bahasa C, contoh: `if`, `int`, `void`, dll.
@@ -182,7 +189,7 @@ Ada beberapa aturan penulisan variabel yang harus kamu ketahui :
 
 Pada bahasa C, variabel harus dideklarasikan terlebih dahulu sebelum bisa digunakan. Seperti halnya gelas tadi, gelas tersebut harus ada terlebih dahulu sebelum bisa digunakan.
 
-Untuk mendeklarasikan sebuah variabel, sintaksnya adalah sebagai berikut :
+Untuk mendeklarasikan sebuah variabel, sintaksnya adalah sebagai berikut:
 
 `<tipe_data> <identifier>`
 
@@ -242,6 +249,8 @@ int main(){
 
 <div align="center">
 
+---
+
 # TIPE DATA
 
 </div>
@@ -254,10 +263,10 @@ Sesuai namanya, tipe data dasar adalah tipe data yang paling dasar dalam bahasa 
 <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/tipe-data.png?raw=true" alt="Pembagian Tipe Data" width="500" >
 </div>
 
-1. Char : adalah tipe data yang berisi 1 huruf atau 1 karakter;
-2. Integer : adalah tipe data yang berupa angka;
-3. Float : adalah tipe data yang berupa bilangan pecahan
-4. Double : adalah tipe data sama seperti float, namun double memiliki ukuran penyimpanan yang lebih besar dibandingkan float.
+1. Char: adalah tipe data yang berisi 1 huruf atau 1 karakter;
+2. Integer: adalah tipe data yang berupa angka;
+3. Float: adalah tipe data yang berupa bilangan pecahan
+4. Double: adalah tipe data sama seperti float, namun double memiliki ukuran penyimpanan yang lebih besar dibandingkan float.
 
 Tipe data dasar diatas memiliki panjang dan ukuran, perhatikan tabel berikut.
 
@@ -311,7 +320,7 @@ Tipe data di atas digunakan untuk menyimpan data berupa bilangan real (floating-
 
 Penggunaan paling umum dari tipe data di atas adalah untuk merepresentasikan satu karakter. Misalnya, `‘A’`, `‘-‘`, dan sebagainya.
 
-### Contoh Program :
+### Contoh Program:
 
 ```c
 #include <stdio.h>
@@ -323,6 +332,8 @@ int main(){
     char jenis_kelamin = 'L';
 }
 ```
+
+---
 
 <div align="center">
 
@@ -338,7 +349,7 @@ merupakan fungsi untuk menampilkan output ke layar komputer. Fungsi ini terdapat
 
 Oleh sebab itu, ketika kita diharuskan untuk menuliskan `#include <stdio.h>` di bagian atas program agar bisa menggunakan fungsi ini.
 
-Berikut ini struktur dasar fungsi `printf()` :
+Berikut ini struktur dasar fungsi `printf()`:
 
 <div align="center">
 <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/output.png?raw=true" alt="Struktur Dasar printf()" width="500">
@@ -346,7 +357,7 @@ Berikut ini struktur dasar fungsi `printf()` :
 
 `"format"` adalah sebuah teks (string) untuk ditampilkan. Lalu tanda `...` akan berisi sebuah variabel atau nilai untuk ditampilkan berdasarkan format yang diberikan pada teks `"format"`.
 
-Mari kita lihat contohnya :
+Mari kita lihat contohnya:
 
 ```c
 #include <stdio.h>
@@ -376,7 +387,7 @@ adalah fungsi untuk mengambil input dari keyboard. Fungsi ini memiliki format se
 <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/0/input.png?raw=true" alt="Struktur Dasar scanf()" width="500">
 </div>
 
-Contoh :
+Contoh:
 
 Program di bawah menerima input berupa bilangan bulat yang disimpan pada variabel `n`, kemudian mencetak nilai variabel `n` dengan format
 
@@ -396,14 +407,16 @@ int main()
 }
 ```
 
-Input :
+Input:
 ```c
 3
 ```
-Output :
+Output:
 ```c
 n mempunyai nilai = 3
 ```
+
+---
 
 <div align="center">
 
@@ -413,7 +426,7 @@ n mempunyai nilai = 3
 
 Operator adalah sebuah simbol yang digunakan untuk melakukan operasi tertentu.
 
-Dilihat dari jumlah operannya, operator dibagi menjadi tiga jenis, yaitu :
+Dilihat dari jumlah operannya, operator dibagi menjadi tiga jenis, yaitu:
 
 - Unary – yakni operator yang bekerja pada satu operan, misalnya `-5`.
 - Binary – yakni operator yang bekerja pada dua operan, misalnya `2 + 3`.
@@ -423,7 +436,7 @@ Dilihat dari kegunaannya, berikut adalah jenis-jenis operator pada bahasa C.
 
 ## Operator Assignment
 
-Operator Assignment digunakan untuk mengisikan (assign) sebuah nilai ke variabel. Simbol yang biasa digunakan adalah tanda sama dengan `(=)`. Contohnya :
+Operator Assignment digunakan untuk mengisikan (assign) sebuah nilai ke variabel. Simbol yang biasa digunakan adalah tanda sama dengan `(=)`. Contohnya:
 
 ```c
 int x, y;
@@ -512,7 +525,7 @@ int main() {
 
 ### Hasil Output
 
-Menjalankan kode di atas akan menghasilkan output berikut :
+Menjalankan kode di atas akan menghasilkan output berikut:
 
 ```
 Prefix Increment: a = 6, c = 6
@@ -550,7 +563,7 @@ Operator-operator logika dalam bahasa C adalah sebagai berikut.
 
 Operator logika pada umumnya digunakan bersamaan dengan operator relasional untuk melakukan tes pada ekspresi yang berhubungan dengan kebenaran suatu kondisi. Penggunaan paling umum adalah untuk melakukan percabangan (akan dipelajari di bagian selanjutnya).
 
-Contoh :
+Contoh:
 
 ```c
 int a, b, c, d;
@@ -679,7 +692,9 @@ Selain operator-operator yang telah dijelaskan sebelumnya, terdapat beberapa ope
 | Increment     | ++     | untuk menambah 1          |
 | Decrement     | --     | untuk mengurangi 1        |
 
-> ## Source :
+---
+
+> ## Referensi :
 
 - “Modul 0: Pengenalan Pemrograman”. [https://github.com/AlproITS/DasarPemrograman/wiki/Modul-0:-Pengenalan-Pemrograman](https://github.com/AlproITS/DasarPemrograman/wiki/Modul-0:-Pengenalan-Pemrograman)
 - “Belajar Pemrograman C #03: Struktur Dasar dan Aturan Penulisan Program C yang Harus dipahami”. [https://www.petanikode.com/c-syntak/](https://www.petanikode.com/c-syntak/)
