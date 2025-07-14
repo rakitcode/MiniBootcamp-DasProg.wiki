@@ -1,24 +1,35 @@
-# Prerequisite: Persiapan Lingkungan Development (Windows)
+# Prerequisite: Prepare Environtment
 
-Sebelum kita memulai petualangan coding dengan bahasa C, kita perlu menyiapkan "arena"-nya terlebih dahulu. Di halaman ini, kita akan menginstal semua yang dibutuhkan di sistem operasi **Windows**.
+Sebelum kita memulai petualangan coding dengan bahasa C, kita perlu menyiapkan environtment yang bisa menunjang kita dalam melakukan eksplorasi Bahasa C. Di halaman ini, kita akan membahas cara menginstal semua yang dibutuhkan. Baik pengguna **Windows, macOS, maupun Linux**.
 
 ---
 
-### Langkah 1: Instalasi Teks Editor (Visual Studio Code)
+## Langkah 1: Instalasi Visual Studio Code
 
-Teks editor adalah tempat kita akan menulis kode. VS Code sangat populer karena ringan, gratis, dan punya banyak ekstensi yang membantu.
+Teks editor adalah tempat kita akan menulis kode. VS Code sangat populer karena ringan, gratis, dan punya banyak ekstensi yang membantu. Langkah ini berlaku untuk semua sistem operasi.
 
-1.  **Unduh VS Code**: Buka situs resminya di [https://code.visualstudio.com/](https://code.visualstudio.com/) dan unduh installer untuk Windows.
-2.  **Jalankan Installer**: Buka file yang sudah diunduh. Saat instalasi, **pastikan Anda mencentang semua opsi di bagian "Other"**, terutama:
-    * `Add "Open with Code" action to Windows Explorer file context menu`
-    * `Add "Open with Code" action to Windows Explorer directory context menu`
-    * `Register Code as an editor for supported file types`
-    * `Add to PATH (requires shell restart)` ← **INI SANGAT PENTING!**
-3.  **Selesaikan Instalasi**: Klik "Next" hingga proses selesai.
+1.  **Unduh VS Code**: Buka situs resminya di [https://code.visualstudio.com/](https://code.visualstudio.com/) dan unduh installer yang sesuai untuk sistem operasi Kita (Windows, macOS, atau Linux).
+2.  **Jalankan Installer**: Buka file yang sudah diunduh dan ikuti petunjuk instalasi.
+    *   **Untuk Pengguna Windows**: Saat instalasi, **pastikan Kita mencentang semua opsi di bagian "Other"**, terutama `Add to PATH`. Ini sangat penting!
+3.  **Instal Ekstensi C/C++**: Buka VS Code, pergi ke menu **Extensions** (ikon balok di samping). Cari dan instal ekstensi **"C/C++"** dari Microsoft. Ini akan memberikan fitur seperti *syntax highlighting* dan *IntelliSense*.
 
-### Langkah 2: Instalasi C/C++ Compiler (MinGW-w64)
+---
+
+## Langkah 2: Instalasi C/C++ Compiler
 
 Compiler adalah program yang akan menerjemahkan kode C yang kita tulis menjadi program yang bisa dijalankan oleh komputer. Kita akan menggunakan MinGW.
+
+### Opsi 1:
+1. **Unduh MinGW**: Lakukan instalasi compiler MinGW, download melalui [sourceforge.net/projects/mingw/](https://sourceforge.net/projects/mingw/).
+2. Sama seperti VSCode, jalankan program installer tersebut. Setelah itu, installer akan mulai menginstall. 
+3. Klik Install dan Continue.
+4. Setelah MinGW terinstalasi, pilih Mark for Installation di checkbox mingw32-base dan mingw32-gcc-g++.
+5. Setelah itu, pilih Installation lalu Apply Changes.
+6. Setelah MinGW terinstalasi, masukkan path folder biner MinGW (`C:/Windows/MinGW/bin` kalau default) ke dalam Environment `variables -> System variables -> Path`.
+7. Klik OK pada semua panel terkait environment variables. Setelah itu, jalankan `gcc --version` untuk memastikan bahwa gcc telah terinstalasi dengan baik dan benar.
+8. Sekarang, kalian bisa jalankan `gcc nama_file.c -o nama_program` untuk mengompilasi program C kalian.
+
+### Opsi 2 (menggunakan MSYS2):
 
 1.  **Unduh MSYS2**: Cara termudah menginstal MinGW adalah melalui MSYS2. Buka [https://www.msys2.org/](https://www.msys2.org/) dan unduh installer-nya.
 2.  **Instal MSYS2**: Jalankan installer dan ikuti petunjuknya. Biarkan lokasi instalasi default di `C:\msys64`.
@@ -38,47 +49,55 @@ Compiler adalah program yang akan menerjemahkan kode C yang kita tulis menjadi p
     * Tekan tombol Windows, ketik `env`, dan pilih **"Edit the system environment variables"**.
     * Di jendela yang muncul, klik **"Environment Variables..."**.
     * Di bagian "System variables", cari dan klik dua kali variabel `Path`.
-    * Klik **"New"**, lalu **paste** path yang tadi Anda copy (`C:\msys64\ucrt64\bin`).
-    * Klik "OK" di semua jendela untuk menyimpan.
+    * Klik **"New"**, lalu **paste** path yang tadi Kita copy (`C:\msys64\ucrt64\bin`).
+    * Klik "OK" di semua windows untuk menyimpan.
 
-### Langkah 3: Verifikasi Instalasi
+---
 
-Untuk memastikan semuanya siap, mari kita periksa.
+### Untuk Pengguna macOS
 
-1.  **Tutup semua terminal** yang sedang terbuka. Buka **Command Prompt** atau **PowerShell** yang baru.
-2.  Ketik perintah berikut untuk mengecek versi compiler C (GCC):
+macOS sudah dilengkapi dengan toolchain bernama **Xcode Command Line Tools**, yang di dalamnya terdapat compiler **Clang** (sepenuhnya kompatibel dengan GCC untuk keperluan kita).
+
+1.  **Buka Terminal**: Kita bisa menemukannya di `Applications/Utilities/Terminal.app` atau cari lewat Spotlight.
+2.  **Jalankan Perintah Instalasi**: Ketik perintah berikut di terminal dan tekan Enter.
+    ```bash
+    xcode-select --install
+    ```
+3.  Sebuah window akan muncul meminta Kita untuk menginstal tools. Klik **"Install"** dan setujui lisensinya. Proses ini akan mengunduh dan menginstal semua yang dibutuhkan.
+
+---
+
+### Untuk Pengguna Linux
+
+Di Linux, kita akan menginstal paket `build-essential` (Debian/Ubuntu) atau "Development Tools" (Fedora/CentOS) yang berisi GCC dan perangkat development lainnya.
+
+1.  **Buka Terminal**.
+2.  **Jalankan perintah sesuai distribusi Linux Kita**:
+    *   **Untuk Debian/Ubuntu/Mint**:
+        ```bash
+        sudo apt update && sudo apt install build-essential
+        ```
+    *   **Untuk Fedora/CentOS/RHEL**:
+        ```bash
+        sudo dnf groupinstall "Development Tools"
+        ```
+    *   **Untuk Arch Linux**:
+        ```bash
+        sudo pacman -S base-devel
+        ```
+
+---
+
+## Langkah 3: Verifikasi Instalasi
+
+Untuk memastikan semuanya siap, mari kita periksa versi compiler.
+
+1.  **Tutup semua terminal** yang sedang terbuka (jika ada). Buka terminal baru (Command Prompt/PowerShell di Windows, atau Terminal di macOS/Linux).
+2.  Ketik perintah berikut untuk mengecek versi compiler:
     ```bash
     gcc --version
     ```
-    Jika instalasi berhasil, akan muncul informasi versi GCC, seperti `gcc.exe (Rev2, Built by MSYS2 project) 14.1.0`.
-3.  Buka VS Code, pergi ke menu **Extensions** (ikon balok di samping). Cari dan instal ekstensi **"C/C++"** dari Microsoft.
-
-### Langkah 4: Membuat Program "Hello World"
-
-Mari kita pastikan semuanya bekerja dengan membuat program pertama.
-
-1.  Buat folder baru di mana saja, misal `C:\BelajarC`.
-2.  Buka VS Code, lalu klik **File > Open Folder...** dan buka folder `C:\BelajarC` tadi.
-3.  Buat file baru dengan nama `main.c`.
-4.  Ketik atau salin kode berikut ke dalam `main.c`:
-    ```c
-    #include <stdio.h>
-
-    int main() {
-        printf("Hello, World! Setup berhasil!\n");
-        return 0;
-    }
-    ```
-5.  Buka terminal di dalam VS Code (**Terminal > New Terminal**).
-6.  **Compile kode tersebut** dengan mengetik perintah berikut di terminal:
-    ```bash
-    gcc main.c -o main.exe
-    ```
-7.  Jika tidak ada error, sebuah file baru bernama `main.exe` akan muncul. **Jalankan program** itu dengan mengetik:
-    ```bash
-    .\main.exe
-    ```
-8.  Jika di layar muncul tulisan `Hello, World! Setup berhasil!`, maka **SELAMAT!** Lingkungan Anda sudah siap 100% untuk coding bahasa C.
+    Jika Kita pengguna macOS, Kita juga bisa menggunakan `clang --version`. Jika instalasi berhasil, akan muncul informasi versi compiler.
 
 ---
 [[Home]] <--- **Navigasi** ---> [[Modul 0: Pengenalan Bahasa C]]
