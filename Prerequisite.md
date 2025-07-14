@@ -1,4 +1,4 @@
-# Prerequisite: Prepare Environtment
+# Prerequisite: Prepare Environment
 
 Sebelum kita memulai petualangan coding dengan bahasa C, kita perlu menyiapkan environtment yang bisa menunjang kita dalam melakukan eksplorasi Bahasa C. Di halaman ini, kita akan membahas cara menginstal semua yang dibutuhkan. Baik pengguna **Windows, macOS, maupun Linux**.
 
@@ -100,4 +100,6 @@ Untuk memastikan semuanya siap, mari kita periksa versi compiler.
     Jika Kita pengguna macOS, Kita juga bisa menggunakan `clang --version`. Jika instalasi berhasil, akan muncul informasi versi compiler.
 
 ---
-[[Home]] <--- **Navigasi** ---> [[Modul 0: Pengenalan Bahasa C]]
+<p align="center">
+  <b>© 2025 Tim RakitCode Academy.</b>
+</p>
