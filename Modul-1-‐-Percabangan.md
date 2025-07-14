@@ -393,3 +393,9 @@ Ganjil
 - “Belajar Pemrograman C #07: Mengenal 6 Macam Bentuk Blok Percabangan”. [https://www.petanikode.com/c-percabangan/](https://www.petanikode.com/c-percabangan/)
 - “Belajar Bahasa C #6 : Macam Bentuk Percabangan Bahasa C”. [https://praktekotodidak.com/percabangan-bahasa-c/](https://praktekotodidak.com/percabangan-bahasa-c/)
 - “Decision Making in C (if , if..else, Nested if, if-else-if )”. [https://www.geeksforgeeks.org/decision-making-c-cpp/](https://www.geeksforgeeks.org/decision-making-c-cpp/)
+
+---
+
+<p align="center">
+  <b>© 2025 Tim RakitCode Academy.</b>
+</p>

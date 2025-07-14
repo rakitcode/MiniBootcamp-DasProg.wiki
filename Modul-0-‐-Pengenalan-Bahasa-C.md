@@ -701,3 +701,9 @@ Selain operator-operator yang telah dijelaskan sebelumnya, terdapat beberapa ope
 - “Belajar Pemrograman C #04: Mengenal Fungsi Input dan Output pada C”. [https://www.petanikode.com/c-input-output/](https://www.petanikode.com/c-input-output/)
 - “Belajar Pemrograman C #05: Mengenal Variabel, Tipe Data, Konstanta”. [https://www.petanikode.com/c-variabel/](https://www.petanikode.com/c-variabel/)
 - “Belajar Pemrograman C #06: Enam Macam Operator yang Harus diketahui pada C”. [https://www.petanikode.com/c-operator/](https://www.petanikode.com/c-operator/)
+
+---
+
+<p align="center">
+  <b>© 2025 Tim RakitCode Academy.</b>
+</p>
