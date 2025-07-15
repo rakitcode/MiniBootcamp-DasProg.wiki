@@ -32,7 +32,7 @@ Pilih **salah satu** dari dua opsi di bawah ini untuk menginstal MinGW.
 3. Klik Install dan Continue.
 4. Setelah MinGW terinstalasi, pilih Mark for Installation di checkbox mingw32-base dan mingw32-gcc-g++.
 5. Setelah itu, pilih Installation lalu Apply Changes.
-6. Setelah MinGW terinstalasi, masukkan path folder biner MinGW (`C:/Windows/MinGW/bin` kalau default) ke dalam Environment `variables -> System variables -> Path`.
+6. Setelah MinGW terinstalasi, masukkan path folder biner MinGW (`C:\MinGW\bin` kalau default) ke dalam `Environment variables -> System variables -> Path`.
 7. Klik OK pada semua panel terkait environment variables.
 8. Sekarang, kalian bisa jalankan `gcc nama_file.c -o nama_program` untuk mengompilasi program C kalian.
 

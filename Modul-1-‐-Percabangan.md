@@ -1,4 +1,4 @@
-# Modul 2: Percabangan 🔀
+# Modul 1: Percabangan 🔀
 
 > [!WARNING]
 > 🚧 **Halaman ini Sedang dalam Pengerjaan** 🚧
