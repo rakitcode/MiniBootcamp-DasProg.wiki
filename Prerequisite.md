@@ -26,7 +26,7 @@ Di Windows, kita akan menginstal **MinGW-w64**, yang menyediakan GCC (GNU Compil
 
 Pilih **salah satu** dari dua opsi di bawah ini untuk menginstal MinGW.
 
-### Opsi 1:
+### Opsi 1 (direkomendasikan):
 1. **Unduh MinGW**: Lakukan instalasi compiler MinGW, download melalui [sourceforge.net/projects/mingw/](https://sourceforge.net/projects/mingw/).
 2. Sama seperti VSCode, jalankan program installer tersebut. Setelah itu, installer akan mulai menginstall. 
 3. Klik Install dan Continue.
