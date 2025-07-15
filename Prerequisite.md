@@ -1,4 +1,4 @@
-# Prerequisite: Prepare Environment
+# Prerequisite: Prepare Environment 🛠️
 
 Sebelum kita memulai petualangan coding dengan bahasa C, kita perlu menyiapkan environtment yang bisa menunjang kita dalam melakukan eksplorasi Bahasa C. Di halaman ini, kita akan membahas cara menginstal semua yang dibutuhkan. Baik pengguna **Windows, macOS, maupun Linux**.
 
@@ -17,7 +17,12 @@ Teks editor adalah tempat kita akan menulis kode. VS Code sangat populer karena 
 
 ## Langkah 2: Instalasi C/C++ Compiler
 
-Compiler adalah program yang akan menerjemahkan kode C yang kita tulis menjadi program yang bisa dijalankan oleh komputer. Kita akan menggunakan MinGW.
+Compiler adalah program yang akan menerjemahkan kode C yang kita tulis menjadi program yang bisa dijalankan oleh komputer.
+
+### Untuk Pengguna Windows
+Di Windows, kita akan menginstal **MinGW-w64**, yang menyediakan GCC (GNU Compiler Collection).
+
+Pilih **salah satu** dari dua opsi di bawah ini untuk menginstal MinGW.
 
 ### Opsi 1:
 1. **Unduh MinGW**: Lakukan instalasi compiler MinGW, download melalui [sourceforge.net/projects/mingw/](https://sourceforge.net/projects/mingw/).
@@ -26,7 +31,7 @@ Compiler adalah program yang akan menerjemahkan kode C yang kita tulis menjadi p
 4. Setelah MinGW terinstalasi, pilih Mark for Installation di checkbox mingw32-base dan mingw32-gcc-g++.
 5. Setelah itu, pilih Installation lalu Apply Changes.
 6. Setelah MinGW terinstalasi, masukkan path folder biner MinGW (`C:/Windows/MinGW/bin` kalau default) ke dalam Environment `variables -> System variables -> Path`.
-7. Klik OK pada semua panel terkait environment variables. Setelah itu, jalankan `gcc --version` untuk memastikan bahwa gcc telah terinstalasi dengan baik dan benar.
+7. Klik OK pada semua panel terkait environment variables.
 8. Sekarang, kalian bisa jalankan `gcc nama_file.c -o nama_program` untuk mengompilasi program C kalian.
 
 ### Opsi 2 (menggunakan MSYS2):
@@ -98,6 +103,40 @@ Untuk memastikan semuanya siap, mari kita periksa versi compiler.
     gcc --version
     ```
     Jika Kita pengguna macOS, Kita juga bisa menggunakan `clang --version`. Jika instalasi berhasil, akan muncul informasi versi compiler.
+
+---
+
+## Langkah 4: Instalasi Ekstensi Code Runner (Opsional tapi Direkomendasikan)
+
+Setelah compiler berhasil terinstal, ada satu ekstensi lagi yang akan sangat mempermudah hidup kita: **Code Runner**. Ekstensi ini memungkinkan kita untuk menjalankan file C dengan satu klik atau shortcut keyboard, tanpa perlu mengetik perintah `gcc` secara manual di terminal setiap saat.
+
+1.  Buka kembali **Visual Studio Code**.
+2.  Pergi ke menu **Extensions** (ikon balok di samping, atau `Ctrl+Shift+X`).
+3.  Di kotak pencarian, ketik `Code Runner`.
+4.  Pilih ekstensi **Code Runner** dari developer **.jun Han** dan klik **Install**.
+
+### Konfigurasi Code Runner
+Agar lebih optimal, ada dua pengaturan yang sangat disarankan untuk diaktifkan:
+
+1.  **Buka Settings**: Klik ikon gerigi (⚙️) di pojok kiri bawah VS Code, lalu pilih **Settings** (atau gunakan shortcut `Ctrl+,`).
+2.  **Cari Pengaturan Code Runner**: Di kotak pencarian Settings, ketik `Code Runner`.
+3.  **Aktifkan "Run in Terminal"**: Cari pengaturan `Code-runner: Run In Terminal` dan **centang kotaknya**. Ini akan membuat program berjalan di terminal VS Code, sehingga Anda bisa memberikan input jika program memintanya (misalnya menggunakan `scanf`).
+4.  **Aktifkan "Save File Before Run"**: Cari pengaturan `Code-runner: Save File Before Run` dan **centang kotaknya**. Ini memastikan file Anda selalu tersimpan sebelum dijalankan, jadi Anda tidak akan menjalankan versi kode yang lama.
+
+Dengan ekstensi ini, Anda bisa menjalankan kode C dengan cara:
+- Klik kanan di dalam file kode Anda dan pilih **Run Code**.
+- Atau gunakan shortcut `Ctrl+Alt+N`.
+
+---
+
+## 🎥 Video Tutorial Instalasi
+Jika Anda lebih suka mengikuti panduan visual, kami telah menyiapkan link youtube video tutorial untuk setiap sistem operasi:
+
+| Sistem Operasi | Link Video Tutorial |
+| :--: | :--: |
+| **Windows** | [Instalasi VSCode dan MinGW di Windows](https://www.youtube.com/watch?v=9563Y0kxxzM) |
+| **macOS** | [Setup VSCode C/C++ di macOS](https://www.youtube.com/watch?v=fnMw8Taz7cY) |
+| **Linux (Ubuntu)** | [Setup VSCode C/C++ di Linux (Ubuntu)](https://www.youtube.com/watch?v=4e7pa6Pf3VQ) |
 
 ---
 <p align="center">
