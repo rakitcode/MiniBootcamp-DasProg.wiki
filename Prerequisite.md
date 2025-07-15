@@ -2,6 +2,8 @@
 
 Sebelum kita memulai petualangan coding dengan bahasa C, kita perlu menyiapkan environtment yang bisa menunjang kita dalam melakukan eksplorasi Bahasa C. Di halaman ini, kita akan membahas cara menginstal semua yang dibutuhkan. Baik pengguna **Windows, macOS, maupun Linux**.
 
+> **Sekilas Tentang IDE**: Mungkin Anda pernah mendengar istilah IDE (Integrated Development Environment). Secara sederhana, IDE adalah aplikasi perangkat lunak yang menyediakan berbagai alat yang dibutuhkan oleh programmer untuk menulis, menguji, dan menjalankan kode program dalam satu tempat yang terintegrasi. **Visual Studio Code** (VS Code) adalah editor source code buatan Microsoft yang beroperasi pada komputer desktop dan kompatibel dengan sistem operasi Windows, macOS, dan Linux. VS Code cocok untuk beragam bahasa pemrograman. Selain itu, editor ini memiliki ekosistem extension yang luas yang dapat mendukung berbagai bahasa pemrograman lainnya. Karena serbaguna dan memiliki extension yang beragam, Visual Studio Code menjadi pilihan populer di kalangan developer untuk beragam tugas pemrograman.
+
 ---
 
 ## Langkah 1: Instalasi Visual Studio Code
