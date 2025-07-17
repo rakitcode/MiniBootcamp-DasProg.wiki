@@ -26,7 +26,7 @@ Di Windows, kita akan menginstal **MinGW-w64**, yang menyediakan GCC (GNU Compil
 
 Pilih **salah satu** dari dua opsi di bawah ini untuk menginstal MinGW.
 
-### Opsi 1 (direkomendasikan):
+### Opsi 1:
 1. **Unduh MinGW**: Lakukan instalasi compiler MinGW, download melalui [sourceforge.net/projects/mingw/](https://sourceforge.net/projects/mingw/).
 2. Sama seperti VSCode, jalankan program installer tersebut. Setelah itu, installer akan mulai menginstall. 
 3. Klik Install dan Continue.
@@ -41,7 +41,7 @@ Pilih **salah satu** dari dua opsi di bawah ini untuk menginstal MinGW.
     * Klik "OK" di semua jendela untuk menyimpan perubahan.
 7. Sekarang, kalian bisa jalankan `gcc nama_file.c -o nama_program` untuk mengompilasi program C kalian.
 
-### Opsi 2 (menggunakan MSYS2):
+### Opsi 2:
 
 1.  **Unduh MSYS2**: Cara termudah menginstal MinGW adalah melalui MSYS2. Buka [https://www.msys2.org/](https://www.msys2.org/) dan unduh installer-nya.
 2.  **Instal MSYS2**: Jalankan installer dan ikuti petunjuknya. Biarkan lokasi instalasi default di `C:\msys64`.
