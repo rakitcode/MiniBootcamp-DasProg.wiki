@@ -110,7 +110,7 @@ int main() {
 - Perulangan berhenti saat `i >= 10`.
 
 <div align="center">
-    <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/2/for-while.png?raw=true" alt="Analogi For While">
+    <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/2/for-while.jpg?raw=true" alt="Analogi For While">
 </div>
 
 ## 3. Perulangan `do-while`
