@@ -41,7 +41,7 @@ Percabangan `if` adalah bentuk percabangan paling sederhana karena hanya memilik
     <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/1/if.png?raw=true" alt="Percabangan if">
 </div>
 
-### Sintaks:
+### Sintaks
 ```c
 if (<Ekspresi/Kondisi>) {
 
@@ -55,12 +55,12 @@ Cara kerja percabangan `if` yaitu memeriksa dan mengevaluasi suatu kondisi untuk
 Jika kondisi tersebut benar/bernilai `TRUE (1)`, kode yang di dalam bracket akan dieksekusi.
 Sebaliknya jika kondisi tersebut salah/bernilai `FALSE (0)`, kode yang di dalam bracket tidak akan dieksekusi.
 
-### Simpelnya:
+### Simpelnya
 - Program memeriksa kondisi di dalam `if`.
 - Jika kondisi bernilai *TRUE* (1), kode di dalam kurung kurawal `{}` akan dieksekusi.
 - Jika kondisi bernilai *FALSE* (0), kode di dalam kurung kurawal akan dilewati.
 
-### Contoh Program:
+### Contoh Program
 
 Misalkan ada indikator bahan bakar di mobil yang menyala jika bahan bakar kurang dari 10 liter.
 
@@ -78,7 +78,7 @@ int main() {
 }
 ```
 
-### Output:
+### Output
 ```
 Lampu Indikator menyala!
 ```
@@ -93,7 +93,7 @@ Percabangan `if/else` memiliki dua blok pilihan: satu untuk kondisi *TRUE* dan s
     <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/1/if-else.png?raw=true" alt="Percabangan if">
 </div>
 
-### Sintaks:
+### Sintaks
 ```c
 if (<Ekspresi/Kondisi>) {
     
@@ -112,11 +112,11 @@ Cara kerja percabangan `if-else` yaitu memeriksa kondisi dalam `if`.
 Jika kondisi tersebut bernilai `TRUE (1)`, Program akan menjalankan kode di dalam bracket `if`.
 Sebaliknya jika kondisi tersebut bernilai `FALSE (0)`, kode di dalam `else` lah yang akan dijalankan.
 
-### Simpelnya:
+### Simpelnya
 - Jika kondisi dalam `if` bernilai *TRUE* (1), blok `if` dieksekusi.
 - Jika kondisi bernilai *FALSE* (0), blok `else` dieksekusi.
 
-### Contoh Program:
+### Contoh Program
 Seorang teman akan meminta hotspot jika kuotanya kurang dari 100 MB, atau mengatakan "Kuota Masih Ada" jika kuota lebih dari 100 MB.
 
 ```c
@@ -137,7 +137,7 @@ int main() {
 }
 ```
 
-### Output:
+### Output
 ```
 Kuota Masih Ada
 ```
@@ -152,7 +152,7 @@ Percabangan `if/else if` memungkinkan lebih dari dua pilihan dengan beberapa kon
     <img src="https://github.com/rakitcode/MiniBootcamp-DasProg/blob/main/images/1/if-else-if.png?raw=true" alt="Percabangan if">
 </div>
 
-### Sintaks:
+### Sintaks
 ```c
 if (<Ekspresi/Kondisi>) {
 
@@ -177,12 +177,12 @@ Cara kerja percabangan if-else yaitu memeriksa kondisi dalam if.
 - Apabila kondisi pertama tidak memenuhi, maka ia akan memerika kondisi didalam `else-if`, apabila benar/bernilai `TRUE (1)`, maka ia akan menjalankan perintah dalam bracket tersebut, apabila tidak maka ia akan menjalankan sequence selanjutnya.
 - Apabila kita menyediakan statement `else` diakhir, maka ketika seluruh kondisi if dan `else-if` salah/tidak memenuhi atau `FALSE (0)`, maka secara otomatis ia akan menjalankan perintah di dalam else tersebut.
 
-### Simpelnya:
+### Simpelnya
 - Program memeriksa kondisi pertama di `if`. Jika *TRUE*, blok `if` dieksekusi.
 - Jika *FALSE*, program memeriksa kondisi di `else if`. Jika *TRUE*, blok `else if` dieksekusi.
 - Jika semua kondisi *FALSE*, blok `else` (jika ada) akan dieksekusi.
 
-### Contoh Program:
+### Contoh Program
 Klasifikasi usia seseorang berdasarkan umur (misalnya, umur = 25 tahun).
 
 ```c
@@ -208,7 +208,7 @@ int main() {
 }
 ```
 
-### Output:
+### Output
 ```
 Kamu sudah Dewasa
 ```
@@ -219,7 +219,7 @@ Kamu sudah Dewasa
 
 Percabangan `switch/case` digunakan untuk memilih satu dari banyak alternatif berdasarkan nilai variabel bertipe `int` atau `char`.
 
-### Sintaks:
+### Sintaks
 ```c
 switch (variabel) {
     case <nilai>:
@@ -239,12 +239,12 @@ Pada `<value>`, kita bisa isi dengan nilai yang nanti akan dibandingkan dengan v
 
 Setiap case harus diakhiri dengan `break`. karena apabila tidak maka ia akan tetap menjalankan blok case di bawahnya hingga bertemu `break` lain atau pada akhir blok switch. Tapi khusus untuk default, tidak perlu diakhiri dengan `break` karena dia terletak di bagian akhir dan memang fungsinya untuk mengakhiri switch.
 
-### Simpelnya:
+### Simpelnya
 - Program membandingkan nilai variabel dengan setiap `case`.
 - Jika cocok, kode di dalam `case` dieksekusi hingga bertemu `break`.
 - Jika tidak ada `case` yang cocok, blok `default` (jika ada) dieksekusi.
 
-### Contoh Program:
+### Contoh Program
 Menentukan kota berdasarkan huruf awal plat nomor.
 
 ```c
@@ -288,7 +288,7 @@ Surabaya
 
 Operator *ternary* adalah bentuk singkat dari `if/else` dalam satu baris.
 
-### Sintaks:
+### Sintaks
 ```bash
 (kondisi) ? (kode jika TRUE) : (kode jika FALSE)
 ```
@@ -301,7 +301,7 @@ Operator *ternary* adalah bentuk singkat dari `if/else` dalam satu baris.
 - Jika kondisi sebelum `?` bernilai *TRUE*, bagian sebelum `:` dieksekusi.
 - Jika *FALSE*, bagian setelah `:` dieksekusi.
 
-### Contoh Program:
+### Contoh Program
 Menentukan apakah seseorang lulus berdasarkan nilai (misalnya, nilai >= 75).
 
 ```c
@@ -317,7 +317,7 @@ int main() {
 }
 ```
 
-### Program di atas ekuivalen dengan:
+### Program di atas ekuivalen dengan
 ```c
 #include <stdio.h>
 
@@ -343,7 +343,7 @@ int main()
 
 Percabangan bersarang adalah percabangan di dalam percabangan lain.
 
-### Contoh Program:
+### Contoh Program
 Menentukan apakah angka positif/negatif dan ganjil/genap.
 
 ```c
@@ -379,7 +379,7 @@ int main() {
 }
 ```
 
-### Output (misal input 7):
+### Output (misal input 7)
 ```
 Angka Positif
 Ganjil
@@ -389,10 +389,10 @@ Ganjil
 
 > ## Referensi
 
-- “Modul 1: Percabangan”. [https://github.com/AlproITS/DasarPemrograman/wiki/Modul-1:-Percabangan](https://github.com/AlproITS/DasarPemrograman/wiki/Modul-1:-Percabangan)
-- “Belajar Pemrograman C #07: Mengenal 6 Macam Bentuk Blok Percabangan”. [https://www.petanikode.com/c-percabangan/](https://www.petanikode.com/c-percabangan/)
-- “Belajar Bahasa C #6 : Macam Bentuk Percabangan Bahasa C”. [https://praktekotodidak.com/percabangan-bahasa-c/](https://praktekotodidak.com/percabangan-bahasa-c/)
-- “Decision Making in C (if , if..else, Nested if, if-else-if )”. [https://www.geeksforgeeks.org/decision-making-c-cpp/](https://www.geeksforgeeks.org/decision-making-c-cpp/)
+- “Modul 1: Percabangan”. [github.com/AlproITS/DasarPemrograman/wiki/Modul-1:-Percabangan](https://github.com/AlproITS/DasarPemrograman/wiki/Modul-1:-Percabangan)
+- “Belajar Pemrograman C #07: Mengenal 6 Macam Bentuk Blok Percabangan”. [www.petanikode.com/c-percabangan/](https://www.petanikode.com/c-percabangan/)
+- “Belajar Bahasa C #6 : Macam Bentuk Percabangan Bahasa C”. [praktekotodidak.com/percabangan-bahasa-c/](https://praktekotodidak.com/percabangan-bahasa-c/)
+- “Decision Making in C (if , if..else, Nested if, if-else-if )”. [www.geeksforgeeks.org/decision-making-c-cpp/](https://www.geeksforgeeks.org/decision-making-c-cpp/)
 
 ---
 
