@@ -308,7 +308,7 @@ int main() {
 
 ## Fungsi-Fungsi String Lainnya
 
-Ada banyak fungsi yang bisa kita gunakan untuk memanipulasi string sesuai dengan kebutuhan. Dalam bahasa C, library `<string.h>` menyediakan berbagai fungsi untuk mengolah string. Berikut adalah beberapa fungsi yang dibagi berdasarkan kegunaannya (diambil dari [www.cplusplus.com](www.cplusplus.com)):
+Ada banyak fungsi yang bisa kita gunakan untuk memanipulasi string sesuai dengan kebutuhan. Dalam bahasa C, library `<string.h>` menyediakan berbagai fungsi untuk mengolah string. Berikut adalah beberapa fungsi yang dibagi berdasarkan kegunaannya diambil dari [www.cplusplus.com](https://cplusplus.com/):
 
 #### Copying
 | Fungsi | Deskripsi |
